@@ -12,7 +12,7 @@ This repository contains my personal solutions to these problems, automatically 
 
 
 <!-- tensortonic:start -->
-# Vishal 2's TensorTonic Solutions
+# Vishal 's TensorTonic Solutions
 
 Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com/?utm_source=github&utm_medium=community&utm_campaign=solutions).
 
